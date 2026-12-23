@@ -88,7 +88,7 @@ footer a { margin-right: 14px; }
     <div class="brand">DiceMate: Dice Chess</div>
   </header>
   <h1>Privacy Policy</h1>
-  <p class="lede">Effective 19 November 2026 (version 1.0.3 added ads from Google AdMob, and from version 1.0.4 an ad between games can come 15 minutes after you install DiceMate instead of after a day: see <a href="#ads">section 5</a>). Applies to DiceMate: Dice Chess for iPhone and its widgets.</p>
+  <p class="lede">Effective 23 December 2026 (version 1.0.3 added ads from Google AdMob, and from version 1.0.4 an ad between games can come 15 minutes after you install DiceMate instead of after a day: see <a href="#ads">section 5</a>; from version 1.0.5 the app sends one anonymous message the first time it opens: see <a href="#first-launch">section 2</a>). Applies to DiceMate: Dice Chess for iPhone and its widgets.</p>
 
   <div class="card felt">
     <h2>The short version</h2>
@@ -96,6 +96,7 @@ footer a { margin-right: 14px; }
       <li>No tracking, no analytics SDKs, and we never sell or share your data.</li>
       <li>DiceMate shows occasional ads from Google AdMob between games, never during one. They are never personalized. Remove Ads or the Club turns them off. Google receives some device data to show them (<a href="#ads">Ads</a>).</li>
       <li>To play online, the app creates an account with a random ID. We store your username, optional display name, country, your online games, ratings and progress, so the game works.</li>
+      <li>The first time you open DiceMate, it sends one anonymous message (app version, App Store country, the hour you downloaded it) so we can count downloads. It carries no identifier and is not linked to your account (<a href="#first-launch">First launch</a>).</li>
       <li>We never ask for your email, phone number, contacts, photos or location.</li>
       <li>Payments are handled by Apple. We never see your payment details.</li>
       <li>Data is stored with Supabase in the European Union (West EU, Ireland).</li>
@@ -140,6 +141,7 @@ footer a { margin-right: 14px; }
     </tbody>
   </table>
   </div>
+  <p id="first-launch"><strong>First launch (from version 1.0.5).</strong> Once per install, the first time DiceMate opens, it sends one message to our server: the app's bundle ID and version, the country of your App Store account, whether it is the App Store version, and the hour DiceMate was first downloaded on your Apple Account (only if that was in the last three days). It contains no account ID, username, device or advertising identifier, and it is stored without any link to you or your account. Your IP address is not stored: to stop abuse, only a keyed hash of it is kept for the day, and deleted after two days. We use it to count new downloads by hour and country, because Apple reports them only once a day. The message is sent once; after that the app never sends it again.</p>
   <p>DiceMate has no chat. In games you can only send preset emotes. The only free text you can type is your username, display name and room names, which pass a name filter.</p>
 
   <h2 id="device">3. What stays on your iPhone</h2>
@@ -150,7 +152,7 @@ footer a { margin-right: 14px; }
     <li>No email address, phone number, real-world address or date of birth.</li>
     <li>No contacts, photos, camera, microphone or location (DiceMate never uses Location Services; Google's ads software estimates an approximate location from your IP address, see <a href="#ads">Ads</a>).</li>
     <li>No advertising identifier (IDFA): DiceMate never asks to track you. No tracking across apps or websites, no data brokers.</li>
-    <li>No analytics or crash-reporting SDKs. The only advertising software is Google's, described in <a href="#ads">Ads</a>.</li>
+    <li>No analytics or crash-reporting SDKs. The only advertising software is Google's, described in <a href="#ads">Ads</a>. The anonymous first-launch message (<a href="#first-launch">section 2</a>) is our own and is sent once.</li>
     <li>No payment details: purchases are made with Apple.</li>
   </ul>
 
@@ -180,7 +182,7 @@ footer a { margin-right: 14px; }
   <p>Legal basis (GDPR and UK GDPR): your consent, where Google's consent message asks for it; otherwise our legitimate interest in keeping DiceMate free with non-personalized ads (Art. 6(1)(f)). You can stop ads altogether with Remove Ads or the Club.</p>
 
   <h2 id="why">6. Why we use it (and our legal bases)</h2>
-  <p>We use your data only to provide DiceMate: online matches, ratings, leaderboards, friends, rooms, progress and cosmetics. Under the GDPR and UK GDPR, this is necessary to provide the service you asked for (Art. 6(1)(b)). Preventing cheating and abuse, handling reports and keeping security logs rely on our legitimate interest in a safe, fair game (Art. 6(1)(f)). We do not use the data we collect for advertising, profiling or automated decisions with legal effects, and we never sell or "share" it as defined by US state privacy laws. The ads, and what Google receives for them, are described in <a href="#ads">section 5</a>.</p>
+  <p>We use your data only to provide DiceMate: online matches, ratings, leaderboards, friends, rooms, progress and cosmetics. Under the GDPR and UK GDPR, this is necessary to provide the service you asked for (Art. 6(1)(b)). Preventing cheating and abuse, handling reports and keeping security logs rely on our legitimate interest in a safe, fair game (Art. 6(1)(f)). The anonymous first-launch message relies on our legitimate interest in knowing how many people download DiceMate (Art. 6(1)(f)). We do not use the data we collect for advertising, profiling or automated decisions with legal effects, and we never sell or "share" it as defined by US state privacy laws. The ads, and what Google receives for them, are described in <a href="#ads">section 5</a>.</p>
 
   <h2 id="visible">7. What other players see</h2>
   <ul>
@@ -207,6 +209,7 @@ footer a { margin-right: 14px; }
     <li><strong>Quick-match requests:</strong> deleted within an hour. Unanswered live challenges expire after 15 minutes, rooms after 30 minutes.</li>
     <li><strong>Failed room-code attempts</strong> (to stop code guessing): deleted after one day.</li>
     <li><strong>Reports:</strong> kept while needed for moderation. If you delete your account, reports about you are deleted, and your name is removed from reports you sent.</li>
+    <li><strong>First-launch messages:</strong> kept, with no link to you, while we need the download statistics. The keyed hash of the IP address used against abuse is deleted after two days.</li>
     <li><strong>Hosting logs</strong> (IP address, request details): kept for a short period by Supabase under its log-retention rules, then deleted.</li>
     <li><strong>Ads data:</strong> kept by Google under its own retention rules (see <a href="#ads">Ads</a>). On your iPhone, DiceMate only remembers when it was installed and when the last ad was shown, to apply the rules above.</li>
   </ul>
